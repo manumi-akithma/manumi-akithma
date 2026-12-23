@@ -30,6 +30,8 @@ and financial decision-making.
 | :--- | :--- | :--- |
 | BSc (Hons) in Management Information Systems (Special) | NSBM Green University | Currently Pursuing |
 | ACCA Professional Qualification | Achievers Institute | Currently Pursuing |
+| Diploma in Information Technology (Pearson) | ESOFT Metro Campus | Completed |
+| Diploma in English (Pearson) | ESOFT Metro Campus | Completed |
 
 ---
 
